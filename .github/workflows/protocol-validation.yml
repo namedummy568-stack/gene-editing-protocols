@@ -1,0 +1,24 @@
+name: Protocol Validation
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'protocols/**'
+
+jobs:
+  validate-protocol:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.x'
+    - name: Simulate Protocol Validation
+      run: |
+        echo "Running simulated protocol validation for changes in protocols/ directory..."
+        # In a real scenario, this would involve running tests or linting
+        # For now, we'll just print a success message
+        echo "Protocol validation simulated successfully."
